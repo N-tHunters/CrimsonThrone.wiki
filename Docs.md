@@ -1,1 +1,0 @@
-# CrimsonThrone documentation
